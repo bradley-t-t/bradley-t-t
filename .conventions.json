@@ -1,0 +1,10 @@
+{
+  "src": ["assets"],
+  "entry": [],
+  "acronyms": [],
+  "names": ["Trenton", "Taylor"],
+  "keep": ["README.md"],
+  "keepWhy": {
+    "README.md": "GitHub shows the top-level README.md of the repo named after the account (bradley-t-t/bradley-t-t) as the profile page at github.com/bradley-t-t. It is page text, not a doc. The repo-upkeep routine (intelligence error-reporting/services/repo-upkeep/standard.md line 5, prompt line 22) writes it by this path."
+  }
+}
