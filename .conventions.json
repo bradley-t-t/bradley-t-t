@@ -5,6 +5,6 @@
   "names": ["Trenton", "Taylor"],
   "keep": ["README.md"],
   "keepWhy": {
-    "README.md": "GitHub shows the top-level README.md of the repo named after the account (bradley-t-t/bradley-t-t) as the profile page at github.com/bradley-t-t. It is page text, not a doc. The repo-upkeep routine (intelligence error-reporting/services/repo-upkeep/standard.md line 5, prompt line 22) writes it by this path."
+    "README.md": "GitHub shows the top-level README.md of the repo named after the account (bradley-t-t/bradley-t-t) as the profile page at github.com/bradley-t-t. It is page text, not a doc. The repo-upkeep routine writes it by this path: intelligence error-reporting/constants/repos/standard.md line 5 names bradley-t-t/bradley-t-t/README.md as one of the two MD files it writes, error-reporting/constants/repos/repo-upkeep.prompt.md line 23 tells it to keep README.md matching the current repos, and error-reporting/services/repos/RepoSnapshotService.py line 11 lists bradley-t-t/bradley-t-t in PROFILES."
   }
 }
