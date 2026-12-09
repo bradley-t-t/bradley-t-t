@@ -47,6 +47,5 @@ My work is split between this profile and the [TaylorURL org](https://github.com
 - [Resourcing Humans](https://resourced.careers): grades employers A to F on how they treat the people who apply. It reads each company's public job board and every question on its applications, then puts the best-graded employers first. A Chrome extension shows the grade on Indeed, LinkedIn and the rest.
 - [Sunday](https://github.com/bradley-t-t/sunday): my home assistant. Say "Sunday" to the speaker cube, the Mac or the iPhone app and Claude Code answers out loud. Speech recognition and the voice run on a Raspberry Pi at home, and it can start and lock my truck too. It's a private repo.
 - [CryptoFort](https://github.com/bradley-t-t/cryptofort): an encrypted credential vault on npm, with an MCP server that by default lets an AI agent find credentials by name without reading the secrets.
-- [chainwork](https://github.com/TaylorURL/chainwork): the outreach behind TaylorURL, lifted out so another site can run it. A chain of letters and calls is one file, and the engine works out who's owed what today.
 
 </details>
