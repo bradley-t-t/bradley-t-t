@@ -23,6 +23,7 @@ jobs:
       contents: read
       pull-requests: read
       deployments: read
+      statuses: read
     steps:
       - uses: TaylorURL/.github/ship@main
         with:
